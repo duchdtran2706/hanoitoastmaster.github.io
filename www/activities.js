@@ -1,9 +1,5 @@
 $(document).ready(function () {
 	$('#hot-job').gallery();
-	$('.btn-seeJob').click(function () {
-		var lang = localStorage.getItem('lang') || 'vi-VN';
-		window.location.href = location.origin + "/" + lang + '/Career/Vietnam' 
-	});
 });
 
 function SyncWithOfSpan() {

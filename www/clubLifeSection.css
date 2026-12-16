@@ -1,15 +1,15 @@
-﻿.life-at-vti {
+.club-life {
     position: relative;
     margin: 0 auto;
     width: 100%;
     background-color: unset;
     margin-top: 30px;
 }
-    .life-at-vti .header p{
+    .club-life .header p{
         font-size: 20px;
     }
 
-    .life-at-vti .slider-container .row {
+    .club-life .slider-container .row {
         margin: 0 auto;
         width: 85%;
         overflow: hidden;
@@ -17,38 +17,38 @@
         display: none;
     }
 
-    .life-at-vti .slider-container .active-left {
+    .club-life .slider-container .active-left {
         position: relative;
         display: flex !important;
         animation: active-left .5s ease-in-out;
     }
 
-    .life-at-vti .slider-container .active-right {
+    .club-life .slider-container .active-right {
         position: relative;
         display: flex !important;
         animation: active-right .5s ease-in-out;
     }
 
-    .life-at-vti .slider-container .in-active-left {
+    .club-life .slider-container .in-active-left {
         position: relative;
         display: flex !important;
         animation: in-active-left .5s ease-in-out;
     }
 
-    .life-at-vti .slider-container .in-active-right {
+    .club-life .slider-container .in-active-right {
         position: relative;
         display: flex !important;
         animation: in-active-right .5s ease-in-out;
     }
-.life-at-vti .text-center {
+.club-life .text-center {
     font-family: sf-display-light;
 }
-.life-at-vti .header h1 {
+.club-life .header h1 {
     text-transform: uppercase;
     margin-bottom: 10px;
 }
 
-.life-at-vti .content-container {
+.club-life .content-container {
     padding: 30px 20px;
     background-color: white;
     border-radius: 16px;
@@ -93,26 +93,26 @@
     width: 100%;
     border-top: 2px dashed #DAE2EE;
 }
-.life-at-vti .right-modal {
+.club-life .right-modal {
     padding: 0 30px;
     overflow: hidden;
 }
-.life-at-vti-content {
+.club-life-content {
     text-align: center;
     display: none;
     max-height: 570px;
     -webkit-transition: all .3s ease;
 }
-.life-at-vti-content > img{
+.club-life-content > img{
     margin-bottom: 10px;
 }
-.life-at-vti-content p{
+.club-life-content p{
     font-family: sf-display-light;
 }
-.life-at-vti-content h5{
+.club-life-content h5{
     font-family: sf-display-bold;
 }
-    .life-at-vti-content img {
+    .club-life-content img {
         max-height: 340px;
         border-radius: 16px;
     }
@@ -165,7 +165,7 @@
     }
 }
 
-.life-at-vti .slider-container .slider-img {
+.club-life .slider-container .slider-img {
     padding: 0;
 }
 
@@ -179,54 +179,54 @@
         width: 85%;
     }
 
-.life-at-vti .slider-img img, .img-preview img {
+.club-life .slider-img img, .img-preview img {
     width: 100%;
 }
 
-.life-at-vti .img-preview {
+.club-life .img-preview {
     margin-bottom: 10px;
 }
 
-    .life-at-vti .img-preview img {
+    .club-life .img-preview img {
         cursor: pointer;
         opacity: 0.5;
         border-radius: 50%;
         padding: 5px;
     }
 
-.life-at-vti .opacity-off .img-preview img {
+.club-life .opacity-off .img-preview img {
     border: solid 2px #7091c1;
 }
 
-.life-at-vti .opacity-off img {
+.club-life .opacity-off img {
     opacity: 1 !important;
 }
 
-.life-at-vti .opacity-off .title-preview {
+.club-life .opacity-off .title-preview {
     color: #dd9d11;
 }
 
-.life-at-vti .slide-content {
+.club-life .slide-content {
     padding: 4% 4% 0 4%;
     color: #fff;
 }
 
-.life-at-vti .slider-content-pdg-adjust {
+.club-life .slider-content-pdg-adjust {
     padding-top: 3%;
 }
 
-.life-at-vti .slide-content .slider-title {
+.club-life .slide-content .slider-title {
     font-size: 28px;
     font-weight: 500;
 }
 
-.life-at-vti .title-preview {
+.club-life .title-preview {
     font-size: 1.2em;
     font-weight: 500;
     color: #2a3d75;
 }
 
-.life-at-vti .nar-arrow {
+.club-life .nar-arrow {
     cursor: pointer;
     position: absolute;
     top: 0;
@@ -236,11 +236,11 @@
     opacity: 0.7;
 }
 
-    .life-at-vti .nar-arrow:hover {
+    .club-life .nar-arrow:hover {
         opacity: 1;
     }
 
-    .life-at-vti .nar-arrow .arrow-container {
+    .club-life .nar-arrow .arrow-container {
         width: 40px;
         height: 40px;
         border-radius: 50%;
@@ -250,24 +250,24 @@
         background-color: #353535 !important;
     }
 
-    .life-at-vti .nar-arrow:first-child .arrow-container {
+    .club-life .nar-arrow:first-child .arrow-container {
         float: left;
     }
 
-    .life-at-vti .nar-arrow:last-child .arrow-container {
+    .club-life .nar-arrow:last-child .arrow-container {
         float: right;
     }
 
-    .life-at-vti .nar-arrow img {
+    .club-life .nar-arrow img {
         width: 16px;
         height: auto;
     }
 
-.life-at-vti .nar-arrow-left {
+.club-life .nar-arrow-left {
     left: 0;
 }
 
-.life-at-vti .nar-arrow-right {
+.club-life .nar-arrow-right {
     right: 0;
 }
 
@@ -295,7 +295,7 @@
         font-size: 0;
     }
 
-    .is-mobile .life-at-vti .slider-nav {
+    .is-mobile .club-life .slider-nav {
         display: none;
     }
 
@@ -304,32 +304,32 @@
         margin-top: 10px;
     }
 
-    .life-at-vti .sec-container{
+    .club-life .sec-container{
         margin-bottom: 20px;
         padding: 0 20px;
     }
 
-    .life-at-vti .slider-for .row {
+    .club-life .slider-for .row {
         margin-right: 0;
         margin-left: 0;
     }
 
-    .life-at-vti .slick-track{
+    .club-life .slick-track{
         display: flex;
     }
 
-    .life-at-vti .slick-slide {
+    .club-life .slick-slide {
         display: flex;
         height: auto;
         align-items: center;
         justify-content: center;
     }
 
-    .life-at-vti .slide-content .slider-title {
+    .club-life .slide-content .slider-title {
         font-weight: 500;
     }
 
-    .life-at-vti .slider-item {
+    .club-life .slider-item {
         justify-self: center;
         overflow: hidden;
         position: relative;
@@ -339,7 +339,7 @@
         border-radius: 16px;
     }
 
-    .life-at-vti .slider-img {
+    .club-life .slider-img {
         pointer-events: none;
         position: absolute;
         width: 100%;
@@ -347,13 +347,13 @@
         z-index: -1;
     }
 
-    .life-at-vti .slider-img img {
+    .club-life .slider-img img {
         width: 100%;
         height: 100%;
         object-fit: cover;
     }
 
-    .life-at-vti .slide-content {
+    .club-life .slide-content {
         padding: 40px 40px 40px 40px;
         height: 100%;
         color: #fff;
@@ -362,21 +362,21 @@
         align-items: end;
     }
 
-    .life-at-vti .slider-item {
+    .club-life .slider-item {
         position: relative;
     }
-        .life-at-vti .slider-item .slide-content-wrapper {
+        .club-life .slider-item .slide-content-wrapper {
             overflow: auto;
             width: 100%;
             height: 100%;
             transition: height 0.5s ease;
         }
-            .life-at-vti .slider-item .slide-content-wrapper.collapsed {
+            .club-life .slider-item .slide-content-wrapper.collapsed {
                 height: 120px;
             }
         
 
-    .life-at-vti .slider-item .collapse-toggle {
+    .club-life .slider-item .collapse-toggle {
         width: 100%;
         display: block;
         text-align: center;
@@ -385,24 +385,24 @@
         bottom: 10px;
         left: 0;
     }
-    .life-at-vti .slider-item .collapse-toggle img {
+    .club-life .slider-item .collapse-toggle img {
         width: 30px;
     }
 
-        .life-at-vti .slider-item .collapse-toggle a {
+        .club-life .slider-item .collapse-toggle a {
             cursor: pointer;
             display: inline-flex;
             align-items: center;
         }
-    .life-at-vti .slide-content .slider-description {
+    .club-life .slide-content .slider-description {
         font-family: sf-display-light;
     }
-    .life-at-vti .slick-dots {
+    .club-life .slick-dots {
         display: flex;
         justify-content: center;
     }
 
-        .life-at-vti .slick-dots button {
+        .club-life .slick-dots button {
             border-radius: 50%;
             margin: 10px;
             font-size: 0;
@@ -411,7 +411,7 @@
             border: none;
         }
 
-    .life-at-vti .slick-dots li.slick-active button {
+    .club-life .slick-dots li.slick-active button {
         opacity: 1;
     }
  
@@ -419,15 +419,15 @@
 
 @media (max-width: 1024px) and (min-width: 728px) {
 
-    .life-at-vti .sec-container .slider-for{
+    .club-life .sec-container .slider-for{
         margin: 0 30px;
     }
 
-    .life-at-vti .slide-content .slider-title {
+    .club-life .slide-content .slider-title {
         font-size: 4vw;
     }
 
-    .life-at-vti .slide-content .slider-description{
+    .club-life .slide-content .slider-description{
         font-size: 20px;
     }
 
@@ -435,7 +435,7 @@
         font-size: 3vw;
     }
 
-    .life-at-vti .slick-dots li button {
+    .club-life .slick-dots li button {
         width: 20px;
         height: 20px;
     }
@@ -443,7 +443,7 @@
 
 @media (max-width: 727px) and (min-width: 376px) {
 
-    .life-at-vti .slick-dots li button {
+    .club-life .slick-dots li button {
         width: 15px;
         height: 15px;
     }
@@ -454,22 +454,22 @@
 }
 
 @media (max-width: 575px) {
-    .life-at-vti .slide-content {
+    .club-life .slide-content {
         padding: 20px 20px 20px 20px;
     }
-    .life-at-vti .sec-container {
+    .club-life .sec-container {
         margin-bottom: 20px;
         padding: 0 15px;
     }
 }
 @media (max-width: 375px) {
 
-    .life-at-vti .sec-container {
+    .club-life .sec-container {
         margin-bottom: 10px;
         padding: 0 10px;
     }
 
-    .life-at-vti .slick-dots li button {
+    .club-life .slick-dots li button {
         width: 10px;
         height: 10px;
     }

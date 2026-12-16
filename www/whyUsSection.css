@@ -1,21 +1,21 @@
-﻿
 
-.why-vti {
+
+.why-us {
     position: relative;
     margin: 40px auto 0 auto;
     width: 100%;
     background-color: #fff;
 }
-    .why-vti .header-title {
+    .why-us .header-title {
         padding: 35px 0;
     }
-    .why-vti .header-title h1{
+    .why-us .header-title h1{
         margin-bottom: 25px;
     }
-    .why-vti .sec-container .why-vti-row{
+    .why-us .sec-container .why-us-row{
         margin-bottom: 40px;
     }
-.why-vti p{
+.why-us p{
     font-family: sf-display-light;
     padding: 0;
     margin: 0;
@@ -29,22 +29,22 @@ height: 100%;
 grid-template-rows: 1fr 1fr;
 }
 
-.why-vti-row:first-child {
+.why-us-row:first-child {
     justify-content: center;
 }
 
-.why-vti-row:last-child {
+.why-us-row:last-child {
     margin: 0 -20px;
 }
 
-.item-why-vti img {
+.item-why-us img {
     z-index: 10;
     width: 100%;
     height: 99%;
     object-fit: cover;
     border-radius: 10px;
 }
-.item-why-vti a {
+.item-why-us a {
     text-decoration: none;
 }
 
@@ -63,11 +63,11 @@ grid-template-rows: 1fr 1fr;
     padding-top: 10px;
 }
 
-.why-vti-row:first-child .item-des {
+.why-us-row:first-child .item-des {
     bottom: 31px;
 }
 
-.why-vti-row:last-child .item-des {
+.why-us-row:last-child .item-des {
     bottom: 30px;
 }
 
@@ -79,26 +79,26 @@ grid-template-rows: 1fr 1fr;
     left: 25px;
 }
 
-.why-vti-row:first-child .item-line {
+.why-us-row:first-child .item-line {
     bottom: 17px;
 }
 
-.why-vti-row:last-child .item-line {
+.why-us-row:last-child .item-line {
     bottom: 17px;
 }
 
-.item-why-vti.col-sm-3 {
+.item-why-us.col-sm-3 {
     min-height: 253px;
 }
 
-.item-why-vti.col-sm-3 {
+.item-why-us.col-sm-3 {
     padding: 0;
 }
-.item-why-vti .item-des{
+.item-why-us .item-des{
     font-size: 16px;
 }
 
-.item-whyvti-content {
+.item-why-us-content {
     background: white;
     margin: 0 auto;
     padding: 10px;
@@ -109,20 +109,20 @@ grid-template-rows: 1fr 1fr;
     border: 1px solid #DAE2EE;
     box-shadow: 0px 10px 20px 0px rgba(30, 41, 92, 0.07);
 }
-    .item-whyvti-content.active {
+    .item-why-us-content.active {
         background: linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
     }
-    .item-whyvti-content.active span{
+    .item-why-us-content.active span{
         color: #fff;
     }
-    .item-whyvti-content:hover {
+    .item-why-us-content:hover {
         background: linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
     }
-        .item-whyvti-content:hover span {
+        .item-why-us-content:hover span {
             color: #fff;
         }
 
-    .why-vti-row .row {
+    .why-us-row .row {
         justify-content: center;
         margin-left: 0;
         margin-right: 0;
@@ -144,7 +144,7 @@ grid-template-rows: 1fr 1fr;
 
 
 @media (max-width: 1100px) {
-    .why-vti-row:last-child {
+    .why-us-row:last-child {
         margin: 0;
         width: 100%;
     }
@@ -173,7 +173,7 @@ grid-template-rows: 1fr 1fr;
         transition-timing-function: ease-out;
     }
 @media (max-width: 1450px) {
-    .why-vti .sec-container .why-vti-row {
+    .why-us .sec-container .why-us-row {
          margin-bottom: 0; 
     }
 }
@@ -182,13 +182,13 @@ grid-template-rows: 1fr 1fr;
     .qa-mobile h2.qa-title {
         margin-top: 1.75rem;
     }
-    .why-vti {
+    .why-us {
         position: relative;
         background-color: #fff;
         padding: 0 15px 55px 15px;
     }
 
-    .item-why-vti{
+    .item-why-us{
         padding-left: 0px;
         padding-right: 0px;
     }
@@ -202,35 +202,35 @@ grid-template-rows: 1fr 1fr;
 
     }
 
-    .item-whyvti-content {
+    .item-why-us-content {
         margin: 0 auto;
         cursor: pointer;
         width: 100%;
         height: 100%;
         box-shadow: 17px 15px 37px -16px rgba(0,0,0,0.86);
     }
-        .item-whyvti-content .item-image-holder {
+        .item-why-us-content .item-image-holder {
             width: 100%;
             height: auto;
             padding: 5px;
         }
-            .item-whyvti-content .item-image-holder img {
+            .item-why-us-content .item-image-holder img {
                 border-radius: 8px;
             }
     .item-text-holder {
         min-height: unset;
     }
-    .why-vti-row:first-child .item-des, .why-vti-row .item-des, .why-vti-row:last-child .item-des {
+    .why-us-row:first-child .item-des, .why-us-row .item-des, .why-us-row:last-child .item-des {
         bottom: 10%;
     }
 
-    .why-vti-row:first-child .item-line, .why-vti-row .item-line, .why-vti-row:last-child .item-line {
+    .why-us-row:first-child .item-line, .why-us-row .item-line, .why-us-row:last-child .item-line {
         bottom: 5%;
     }
-    .why-vti .sec-container .why-vti-row {
+    .why-us .sec-container .why-us-row {
         margin-bottom: 40px;
     }
-        .why-vti .sec-container .why-vti-row.last-child {
+        .why-us .sec-container .why-us-row.last-child {
             grid-column: 1 / span 2;
             display: block;
             margin: 0 auto;
@@ -239,44 +239,44 @@ grid-template-rows: 1fr 1fr;
 }
 
 @media (max-width: 1024px) and (min-width: 768px){
-    .why-vti-row .item-des{
+    .why-us-row .item-des{
         font-size: 2.5vw;
     }
 }
 
 @media (max-width: 767px) {
-    .why-vti .header-title h1 {
+    .why-us .header-title h1 {
         font-size: 32px;
         margin-bottom: 25px;
     }
 
-    .why-vti-row .item-des, .why-vti-row:first-child .item-des, .why-vti-row:last-child .item-des {
+    .why-us-row .item-des, .why-us-row:first-child .item-des, .why-us-row:last-child .item-des {
         font-size: 3vw;
         padding: 5px 10px;
     }
 }
 
 @media (max-width: 550px){ 
-    .why-vti-row .row {
+    .why-us-row .row {
         padding-bottom: 25px;
     }
-    .why-vti .sec-container .why-vti-row {
+    .why-us .sec-container .why-us-row {
         margin-bottom: 0;
         padding: 0;
     }
     
-    .item-whyvti-content { 
+    .item-why-us-content { 
         box-shadow: 10px 10px 20px -10px rgba(0,0,0,0.86);
         padding: 0;
         border-radius: 8px;
     }
 }
 @media (max-width: 375px) {
-    .why-vti {
+    .why-us {
         position: relative;
         background-color: #fff;
     }
-    .why-vti .header-title h1 {
+    .why-us .header-title h1 {
         font-size: 28px;
     }
 } 

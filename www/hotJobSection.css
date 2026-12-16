@@ -1,4 +1,4 @@
-﻿.hot-job {
+.hot-job {
     height: 100%;
     min-height: 500px;
     background-position: center;
@@ -131,7 +131,7 @@
 
     .dg-wrapper .dg-center .descriptions-container {
         display: block !important;
-        background: url('/home/images/hot-job/hot-job-bg.png'), linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
+        background: linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
         position: absolute;
         top: 0;
         right: 0;
@@ -200,7 +200,7 @@
 }
 .dg-wrapper .dg-wrapper-item .span-left,
 .dg-wrapper .dg-wrapper-item .span-right {
-    background: url('/home/images/hot-job/hot-job-bg.png'), linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
+    background: linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
     position: absolute;
     top: 0;
     color: #fff;
@@ -353,7 +353,7 @@ input.btn-seeJob:hover {
 
         .dg-wrapper .descriptions-img-mb, .descriptions-container-mb {
             width: 50%;
-            background: url('/home/images/hot-job/hot-job-bg.png'), linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
+            background: linear-gradient(90deg, #0873D6 0%, #0835D6 100%);
         }
         .dg-wrapper .descriptions-img-mb {
             border-bottom-left-radius: 16px;

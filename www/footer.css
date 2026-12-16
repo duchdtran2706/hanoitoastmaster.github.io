@@ -1,4 +1,4 @@
-﻿.l-footer {
+.l-footer {
     position: relative;
     overflow: hidden;
     margin: 0 auto;
@@ -45,7 +45,7 @@ li.menu-item:hover .footer-nav-title {
     padding: 7px 12px 8px 12px;
     border-radius: 8px;
 }
-.footer-vti-address{
+.footer-address{
     font-family: sf-display-light;
     text-align: start;
 }
@@ -120,7 +120,6 @@ li.menu-item:hover .footer-nav-title {
     width:24px;
     height:24px;
 }
-
 
 .vc_column_container {
     display: flex;
@@ -209,22 +208,8 @@ img {
     padding-left: 0.5rem;
 }
 
-#footer-info .footer-flag p {
-    margin-bottom: 15px !important;
-    overflow: hidden;
-}
-
-.footer-flag{
-    margin-bottom: 15px;
-}
-
 #page-footer p {
     margin-bottom: 0 !important;
-}
-
-#footer-info .footer-flag p img {
-    margin: 20px 20px 10px 0px;
-    float: left;
 }
 
 #page-footer img {
@@ -244,7 +229,6 @@ img {
         object-fit: contain;
         float: left;
     }
-
 
 #footer-certified > .vc_column-inner > .wpb_wrapper > .vc_inner {
     display: -webkit-box;
@@ -416,10 +400,6 @@ span.text-danger.field-validation-error {
         font-size: 20px !important;
     }
 
-    #footer-info .footer-flag p img {
-        margin: 0px;
-    }
-
     #page-footer .text-center {
         width: 100%;
         padding-left: 15px;
@@ -432,11 +412,6 @@ span.text-danger.field-validation-error {
 
     .mg-bottom-22 {
         margin-bottom: 0px;
-    }
-
-    #footer-info .footer-flag p {
-        margin-bottom: 10px !important;
-        overflow: hidden;
     }
     .footer-login .sec-container {
         width: 100%;
@@ -459,11 +434,6 @@ span.text-danger.field-validation-error {
 
     #page-footer .l-footer p {
         font-size: 18px !important;
-    }
-
-    #footer-info .footer-flag p img {
-        height: 24px;
-        width: 24px;
     }
     .footer-login .text-center {
         font-size: 28px !important;

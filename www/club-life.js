@@ -2,9 +2,9 @@ var currentSlideIndex = -1;
 var isCancelAutoMove = false;
 $(document).ready(function () {
     $('#slider-container').slider();
-    $("#cnt-lifeatVTI1").css("display", "block");
+    $("#cnt-clubLife1").css("display", "block");
     hoverBtnShowContent();
-    $("#btn-lifeatVTI1").addClass("active-btn");
+    $("#btn-clubLife1").addClass("active-btn");
     $("#Vector1").addClass("active-icon");
 });
 
@@ -247,7 +247,7 @@ $(document).ready(function () {
     };
 })(jQuery);
 
-// Fix lifeAtVti slider multi item showing
+// Fix slider multi item showing
 function hideAllSliderItem() {
     $('.slider-container > div.row', '.top-body').removeClass('active-right');
     $('.slider-container > div.row', '.top-body').removeClass('active-left');
@@ -256,17 +256,17 @@ function hideAllSliderItem() {
 
 function hoverBtnShowContent() {
     for (let i = 1; i <= 6; i++) {
-        $("#btn-lifeatVTI" + i).hover(
+        $("#btn-clubLife" + i).hover(
             function () {
-                $("#btn-lifeatVTI1").removeClass("active-btn");
+                $("#btn-clubLife1").removeClass("active-btn");
                 $("#Vector1").removeClass("active-icon");
-                $(".life-at-vti-content").css("display", "none");
-                $("#cnt-lifeatVTI" + i).css("display", "block");
+                $(".club-life-content").css("display", "none");
+                $("#cnt-clubLife" + i).css("display", "block");
 
-                $(".btn-lifeatVTI").removeClass("active-btn");
-                $(".life-vti-icon").removeClass("active-icon");
+                $(".btn-clubLife").removeClass("active-btn");
+                $(".club-life-icon").removeClass("active-icon");
 
-                $("#btn-lifeatVTI" + i).addClass("active-btn");
+                $("#btn-clubLife" + i).addClass("active-btn");
                 $("#Vector" + i).addClass("active-icon");;
 
             }
