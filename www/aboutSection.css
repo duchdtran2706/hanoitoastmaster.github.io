@@ -1,4 +1,4 @@
-﻿.is-desktop .about-section {
+.is-desktop .about-section {
     top: -90px;
     padding: 40px;
     border-radius: 16px;
@@ -6,11 +6,6 @@
 }
 .is-mobile .about-section {
     padding: 0 20px;
-}
-
-@font-face {
-    font-family: 'segoe';
-    src: url('../../assets/fonts/segoe ui.ttf') format('truetype');
 }
 
 @media (min-width: 1025px) {
@@ -23,7 +18,6 @@
         animation: fadein 3s;
         border-radius: 16px;
         display: grid;
-        background: url('/home/images/about/about-us-home.webp');
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
